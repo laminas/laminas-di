@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "64d00dafbd844a04bc5a39f6c9235664",
+    "content-hash": "03459adfe208581e3fca028d31545fab",
     "packages": [
         {
             "name": "laminas/laminas-stdlib",
@@ -1068,16 +1068,16 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.21.30",
+            "version": "0.22.24",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "5c7594f1de086f795a3e62f6a1e06cf87a14352d"
+                "reference": "2e2bc0166a56f10bf0d60d2e81204ab173a439bc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/5c7594f1de086f795a3e62f6a1e06cf87a14352d",
-                "reference": "5c7594f1de086f795a3e62f6a1e06cf87a14352d",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/2e2bc0166a56f10bf0d60d2e81204ab173a439bc",
+                "reference": "2e2bc0166a56f10bf0d60d2e81204ab173a439bc",
                 "shasum": ""
             },
             "require": {
@@ -1134,7 +1134,7 @@
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.21.30"
+                "source": "https://github.com/boundwize/structarmed/tree/0.22.24"
             },
             "funding": [
                 {
@@ -1142,8 +1142,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-22T00:59:45+00:00",
-            "published-time": "2026-11-22T01:00:10+00:00"
+            "time": "2026-12-02T04:19:45+00:00",
+            "published-time": "2026-12-02T04:20:17+00:00"
         },
         {
             "name": "composer/pcre",
@@ -1788,16 +1788,16 @@
         },
         {
             "name": "fidry/cpu-core-counter",
-            "version": "1.4.1",
+            "version": "1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/theofidry/cpu-core-counter.git",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032"
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/d384a7d0d6e67aa497327260ca95023e92dc2032",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032",
+                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/89ae8704b52a5a762789503878ed632fc172b3cc",
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc",
                 "shasum": ""
             },
             "require": {
@@ -1838,7 +1838,7 @@
             ],
             "support": {
                 "issues": "https://github.com/theofidry/cpu-core-counter/issues",
-                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.4.1"
+                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.5.0"
             },
             "funding": [
                 {
@@ -1846,8 +1846,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-09-29T22:11:39+00:00",
-            "published-time": "2026-09-29T22:12:43+00:00"
+            "time": "2026-12-02T09:50:32+00:00",
+            "published-time": "2026-12-02T09:53:45+00:00"
         },
         {
             "name": "kelunik/certificate",
@@ -6413,7 +6413,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0"
+        "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
     },
     "platform-dev": {},
     "platform-overrides": {
