@@ -126,8 +126,8 @@
   </file>
   <file src="src/Container/ServiceManager/AutowireFactory.php">
     <MissingOverrideAttribute>
-      <code><![CDATA[public function __invoke(ContainerInterface $container, $requestedName, ?array $options = null): mixed]]></code>
-      <code><![CDATA[public function canCreate(ContainerInterface $container, $requestedName): bool]]></code>
+      <code><![CDATA[public function __invoke(ContainerInterface $container, $requestedName, ?array $options = null)]]></code>
+      <code><![CDATA[public function canCreate(ContainerInterface $container, $requestedName)]]></code>
     </MissingOverrideAttribute>
   </file>
   <file src="src/DefaultContainer.php">
@@ -419,6 +419,11 @@
     </MissingReturnType>
   </file>
   <file src="test/Container/ServiceManager/AutowireFactoryTest.php">
+    <DeprecatedClass>
+      <code><![CDATA[AutowireFactory::class]]></code>
+      <code><![CDATA[new AutowireFactory($mock)]]></code>
+      <code><![CDATA[new AutowireFactory($mock)]]></code>
+    </DeprecatedClass>
     <MissingReturnType>
       <code><![CDATA[testCanCreateIsPassedToGenericFactory]]></code>
       <code><![CDATA[testInvokeIsPassedToGenericFactory]]></code>

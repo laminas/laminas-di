@@ -46,6 +46,25 @@ return [
 ];
 ```
 
+To register it as an abstract factory with laminas-servicemanager, use
+`Laminas\Di\Container\ServiceManager\AutowireAbstractFactory`. It supports
+laminas-servicemanager 3.x and 4.x and is registered automatically by the
+`Module` and `ConfigProvider` classes.
+
+```php
+return [
+    'abstract_factories' => [
+        \Laminas\Di\Container\ServiceManager\AutowireAbstractFactory::class,
+    ],
+];
+```
+
+> ### Deprecated AutowireFactory For laminas-servicemanager
+>
+> `Laminas\Di\Container\ServiceManager\AutowireFactory` is deprecated since
+> 3.19.0 and does not work with laminas-servicemanager 4.x. Replace it with
+> `Laminas\Di\Container\ServiceManager\AutowireAbstractFactory`.
+
 ## Service Factory For AoT Code Generation
 
 laminas-di also provides a factory for `Laminas\Di\CodeGenerator\InjectorGenerator`.
