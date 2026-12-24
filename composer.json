@@ -40,7 +40,7 @@
     "require-dev": {
         "boundwize/structarmed": "^0.24.0",
         "laminas/laminas-coding-standard": "~2.5.0",
-        "laminas/laminas-servicemanager": "^3.22",
+        "laminas/laminas-servicemanager": "^3.22 || ^4.5",
         "mikey179/vfsstream": "^1.6.12",
         "phpbench/phpbench": "^1.2.7",
         "phpunit/phpunit": "^11.0",
@@ -51,7 +51,7 @@
     "conflict": {
         "zendframework/zend-di": "*",
         "laminas/laminas-servicemanager-di": "*",
-        "laminas/laminas-servicemanager": "<3.13.0 || >=4.0.0",
+        "laminas/laminas-servicemanager": "<3.13.0",
         "amphp/amp": "<2.6.4"
     },
     "suggest": {

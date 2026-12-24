@@ -6,9 +6,12 @@ namespace LaminasTest\Di\Container\ServiceManager;
 
 use Laminas\Di\Container\AutowireFactory as GenericAutowireFactory;
 use Laminas\Di\Container\ServiceManager\AutowireFactory;
+use Laminas\ServiceManager\Factory\AbstractFactoryInterface;
+use Override;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
 use Psr\Container\ContainerInterface;
+use ReflectionMethod;
 use stdClass;
 
 /**
@@ -17,6 +20,15 @@ use stdClass;
 #[CoversClass(AutowireFactory::class)]
 final class AutowireFactoryTest extends TestCase
 {
+    #[Override]
+    protected function setUp(): void
+    {
+        // The deprecated factory cannot be loaded with laminas-servicemanager 4.x
+        if ((new ReflectionMethod(AbstractFactoryInterface::class, 'canCreate'))->hasReturnType()) {
+            $this->markTestSkipped('AutowireFactory is not compatible with laminas-servicemanager 4.x');
+        }
+    }
+
     public function testInvokeIsPassedToGenericFactory()
     {
         $container = $this->createMock(ContainerInterface::class);

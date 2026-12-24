@@ -13,6 +13,9 @@ use Psr\Container\ContainerInterface;
  *
  * This class is purely for compatibility with Laminas\ServiceManager interface which requires container-interop
  *
+ * @deprecated Since 3.19.0, use {@see AutowireAbstractFactory} instead. This class is not compatible with
+ *             laminas-servicemanager 4.x and will be removed in 4.0.0.
+ *
  * @final
  */
 class AutowireFactory implements AbstractFactoryInterface
