@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7a3dc6243e1c5dcc13944becffd2b6c3",
+    "content-hash": "3f905bf81051b3fed01c8dc9640d3c17",
     "packages": [
         {
             "name": "laminas/laminas-stdlib",

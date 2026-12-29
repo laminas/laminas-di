@@ -48,7 +48,7 @@ class ConfigProvider
                 CodeGenerator\InjectorGenerator::class => Container\GeneratorFactory::class,
             ],
             'abstract_factories' => [
-                Container\ServiceManager\AutowireFactory::class,
+                Container\ServiceManager\AutowireAbstractFactory::class,
             ],
         ];
     }
